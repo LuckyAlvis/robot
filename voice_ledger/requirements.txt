@@ -1,0 +1,13 @@
+# 核心依赖
+openai>=1.0.0              # DeepSeek API 客户端（兼容 OpenAI SDK）
+requests>=2.28.0           # HTTP 请求
+python-dotenv>=1.0.0       # 环境变量管理
+
+# 语音处理
+openai-whisper>=20231117   # OpenAI Whisper 语音识别
+sounddevice>=0.4.6         # 麦克风录音
+numpy>=1.24.0              # 数值计算
+
+# 可选依赖（如果 Whisper 安装失败）
+# torch>=2.0.0             # PyTorch（Whisper 依赖）
+# ffmpeg-python>=0.2.0     # FFmpeg Python 绑定
